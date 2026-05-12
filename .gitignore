@@ -1,0 +1,38 @@
+# ── Virtual Environment ────────────────────────────────────────
+venv/
+env/
+.env
+
+# ── Python cache ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Data files — never push client documents ──────────────────
+data/raw/
+data/processed/
+data/temp/
+data/training/
+
+# ── Trained model cache (PaddleOCR downloads these) ───────────
+~/.paddleocr/
+*.pdparams
+*.pdmodel
+
+# ── Training data JSON — contains OCR extracted text ──────────
+data/training_data.json
+
+# ── OS files ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── VS Code settings ───────────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+logs/
